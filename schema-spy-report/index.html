@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>incident_reporting.public</title>
+        <title>incident_reporting</title>
         <!-- Tell the browser to be responsive to screen width -->
         <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
         <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
@@ -42,126 +42,18 @@
     <!-- ADD THE CLASS layout-top-nav TO REMOVE THE SIDEBAR. -->
     <body class="hold-transition skin-blue layout-top-nav">
         <div class="wrapper">
-            <header class="main-header">
-                <nav class="navbar navbar-static-top">
-                    <div class="container">
-                        <div class="navbar-header">
-                            <a href="index.html" class="navbar-brand"><b>incident_reporting</b></a><span class="navbar-brand" style="padding-left: 0">.public</span>
-                            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse"><i class="fa fa-bars"></i></button>
-                        </div>
-
-                        <!-- Collect the nav links, forms, and other content for toggling -->
-                        <div class="collapse navbar-collapse pull-left" id="navbar-collapse">
-                            <ul class="nav navbar-nav">
-                                <li><a href="index.html">Tables <span class="sr-only">(current)</span></a></li>
-                                <li><a href="columns.html" title="All of the columns in the schema">Columns</a></li>
-                                <li><a href="constraints.html" title="Useful for diagnosing error messages that just give constraint name or number">Constraints</a></li>
-                                <li><a href="relationships.html" title="Diagram of table relationships">Relationships</a></li>
-                                <li><a href="orphans.html" title="View of tables with neither parents nor children">Orphan&nbsp;Tables</a></li>
-                                <li><a href="anomalies.html" title="Things that might not be quite right">Anomalies</a></li>
-                                <li><a href="routines.html" title="Procedures and functions">Routines</a></li>
-                            </ul>
-                        </div>
-                        <!-- /.navbar-collapse -->
-                        <!-- Navbar Right Menu -->
-                    </div>
-                    <!-- /.container-fluid -->
-                </nav>
-            </header>
             <!-- Main content -->
             <!-- Full Width Column -->
             <div class="content-wrapper">
                 <!-- Content Header (Page header) -->
                 <section class="content-header">
-                    <h1>Tables</h1><br />
-                    <div class="row">
-                        <div class="col-md-12">
-                            <div class="callout callout-info">
-                                <h4>SchemaSpy Analysis of incident_reporting.public</h4>
-                                <p>Generated on Mon Nov 30 10:09 UTC 2026</p>
-                            </div>
-                        </div>
+                    <div class="callout callout-info">
+                        <h4>SchemaSpy Analysis of incident_reporting</h4>
+                        <p>Generated on Mon Nov 30 10:29 UTC 2026</p>
                     </div>
-                    <a href="incident_reporting.public.xml" title="XML Representation">XML Representation</a><br />
-                    <a href="insertionOrder.txt" title="Useful for loading data into a database">Insertion Order</a>
-                    <a href="deletionOrder.txt" title="Useful for purging data from a database">Deletion Order</a>
                 </section>
                 <!-- Main content -->
                 <section class="content">
-                    <div class="row">
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-aqua"><i class="fa fa-table"></i></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">TABLES</span>
-                                    <span class="info-box-number">21</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-teal"><i class="fa fa-table"></i></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">VIEWS</span>
-                                    <span class="info-box-number">0</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-green"><span class="glyphicon glyphicon-list-alt" aria-hidden="true"></span></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">COLUMNS</span>
-                                    <span class="info-box-number">139</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-yellow"><i class="ion ion-key"></i></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">Constraints</span>
-                                    <span class="info-box-number">11</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-red-active"><i class="fa fa-question" aria-hidden="true"></i></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">Anomalies</span>
-                                    <span class="info-box-number">0</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                        <div class="col-md-2 col-sm-4 col-xs-12">
-                            <div class="info-box">
-                                <span class="info-box-icon bg-navy"><i class="fa fa-file-code-o" aria-hidden="true"></i></span>
-                                <div class="info-box-content">
-                                    <span class="info-box-text">Routines</span>
-                                    <span class="info-box-number">0</span>
-                                </div>
-                                <!-- /.info-box-content -->
-                            </div>
-                            <!-- /.info-box -->
-                        </div>
-                        <!-- /.col -->
-                    </div>
                     <div class="box box-primary">
                         <div class="box-header with-border">
                             <h3 class="box-title">Database Properties</h3>
@@ -173,16 +65,7 @@
                     </div>
                     <div class="box box-primary">
                         <div class="box-header with-border">
-                            <h3 class="box-title">Schema public</h3>
-                            <span class="label label-primary pull-right"><i class="fa fa-cog fa-2x"></i></span>
-                        </div><!-- /.box-header -->
-                        <div class="box-body">
-                            <p> <p>standard public schema</p> </p>
-                        </div><!-- /.box-body -->
-                    </div>
-                    <div class="box box-primary">
-                        <div class="box-header with-border">
-                            <h3 class="box-title">Tables</h3>
+                            <h3 class="box-title">1 Schemas</h3>
                             <span class="label label-primary pull-right"><i class="fa fa-database fa-2x"></i></span>
                         </div><!-- /.box-header -->
                         <div class="box-body">
@@ -195,215 +78,23 @@
                                     data-length-change="false">
                                 <thead>
                                     <tr>
-                                        <th valign="bottom">Table / View</th>
-                                        <th align="right" valign="bottom">Children</th>
-                                        <th align="right" valign="bottom">Parents</th>
-                                        <th align="right" valign="bottom">Columns</th>
-                                        <th align="right" valign="bottom">Rows</th>
-                                        <th align="right" valign="bottom">Type</th>
-                                        <th class="toggle">Comments</th>
+                                        <th valign="bottom">Schema</th>
+                                        <th valign="bottom">Comments</th>
                                     </tr>
                                 </thead>
                                 <tbody>
                                     <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_prisoner_outcome.html">constant_prisoner_outcome</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The outcomes that can follow for a prisoner involved in an incident, for reporting. Copy of the PrisonerOutcome enumeration.</p></td>
+                                        <td class="detail"><a href="public/index.html">public</a></td>
+                                        <td class="comment detail" style="display: table-cell;"><p>standard public schema</p></td>
                                     </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/description_addendum.html">description_addendum</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">8</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>Text added to a report after it was first submitted, in an ordered list. The original description is never edited: additions are appended here instead, so the record of what was said when is preserved. Read report.description followed by these rows in sequence to get the full account.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_user_action.html">constant_user_action</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The actions a user can take on a report, for reporting. Copy of the UserAction enumeration.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/historical_question.html">historical_question</a></td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">7</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>A question from a question set the report no longer uses, preserved when its type was changed. Identical in shape to question except that it hangs off history rather than report. Anything analysing answers over time needs to read both tables, or it will silently miss every report that has been retyped.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/historical_response.html">historical_response</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">10</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>An answer to a question from a question set the report no longer uses, preserved when its type was changed. Identical in shape to response except that it hangs off historical_question. As sensitive as response, and as easy to miss: an extract that reads only response understates what a report contains.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_type_family.html">constant_type_family</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The families incident types are grouped into, for reporting. Copy of the TypeFamily enumeration. Introduced in V1_16, which also renamed type codes to match.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/flyway_schema_history.html">flyway_schema_history</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">10</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/report.html">report</a></td>
-                                        <td class="detail" align="right">8</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">20</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One incident report. The aggregate root: the people involved, the structured question and answer set, the correction requests and the status trail all hang off it. Reports are created in DPS or synchronised from NOMIS, and move through a status workflow from DRAFT to CLOSED. Changing a report&rsquo;s type snapshots the previous question set into history rather than discarding it.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/prisoner_involvement.html">prisoner_involvement</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">9</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One prisoner named on a report, with how they were involved and what happened to them afterwards. Names are copied in at the time of writing rather than resolved live, so they are a snapshot and may differ from the prisoner&rsquo;s current record. A report may name several prisoners in different roles, and the whole row is personal data about the prisoner it names.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_status.html">constant_status</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">5</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The statuses a report can hold, for reporting. Copy of the Status enumeration, with the plain-English definition shown to users and a flag for the statuses downstream consumers should skip.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_type.html">constant_type</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">5</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The incident types a report can have, for reporting. Copy of the Type enumeration. Types are retired rather than deleted, because existing reports still reference them.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_user_type.html">constant_user_type</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The kinds of user who can act on a report, for reporting. Copy of the UserType enumeration - a capacity someone acted in, not a job title.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/question.html">question</a></td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">7</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One question asked on a report, in the order it was asked. Which questions apply is decided by report.type. The question sets - the questions, the answers offered and their wording - are configured in the incident reporting front end, which is the source of truth; this table only receives what was asked on each report, with the wording as shown at the time, so a later correction to the question set does not rewrite existing reports. Answers hang off this in response - a question with no response rows was asked but not answered.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/analytical_marker.html">analytical_marker</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">2</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>Maps answer codes to the kinds of serious harm they indicate, so reporting can count incidents involving, say, a hospital admission without hard-coding a list of answer codes. Reference data derived from the AnalyticalMarkerType enumeration - it is about the question set, not about any person, and contains no personal data. One answer can carry several markers, hence the composite key.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_staff_role.html">constant_staff_role</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The ways a member of staff can be involved in an incident, for reporting. Copy of the StaffRole enumeration.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/correction_request.html">correction_request</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">10</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One request to change a report, or one recorded action taken on it. Despite the name this is the general trail of what people have asked for and done - a data warden sending a report back for more detail, a reporter resubmitting it, a report being marked as a duplicate. The newest row&rsquo;s user_action is mirrored onto report.last_user_action.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/constant_prisoner_role.html">constant_prisoner_role</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">3</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>The ways a prisoner can be involved in an incident, for reporting. Copy of the PrisonerRole enumeration.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/staff_involvement.html">staff_involvement</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">8</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One member of staff named on a report, with how they were involved. Names are copied in at the time of writing rather than resolved live. Staff can be named as witnesses, as first on scene, as injured, or as suspected of involvement themselves - so this table is not only an audit of who did the paperwork.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/response.html">response</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">10</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>One answer given to a question. A question can have several responses where more than one option applies, which is why this is a table rather than a column on question. The answer is what makes this schema sensitive: responses record injuries, weapons, methods of self-harm, whether police were involved and what was found.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/status_history.html">status_history</a></td>
-                                        <td class="detail" align="right">0</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">5</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>Every status the report has held, in order, with who changed it and when. Append-only: the current status is on report.status and this is how it got there. Note that a report can be reopened, so a status can appear more than once for the same report.</p></td>
-                                    </tr>
-                                    <tr class="tbl even" valign="top">
-                                        <td class="detail"><a href="tables/history.html">history</a></td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">1</td>
-                                        <td class="detail" align="right">5</td>
-                                        <td class="detail" align="right">-1</td>
-                                        <td class="detail" align="right">Table</td>
-                                        <td class="comment detail" style="display: table-cell;"><p>A snapshot of the question and answer set as it stood before the report&rsquo;s type was changed. Changing the type changes which questions apply, so the previous set is preserved here with its answers in historical_question and historical_response rather than being deleted. One row per type change, so a report retyped twice has two.</p></td>
-                                    </tr>
+                                </tbody>
                             </table>
                         </div>
-                    </div><!-- /.box-body -->
+                        <!-- /.box-body -->
+                    </div>
                 </section>
                 <!-- /.content -->
-                <script>
-                    var config = {
-                        pagination: true
-                    }
-                </script>
+
             </div>
             <!-- /.content-wrapper -->
             <footer class="main-footer">
@@ -450,7 +141,7 @@
         <script src="bower/codemirror/sql.js"></script>
         <!-- AdminLTE App -->
         <script src="bower/admin-lte/dist/js/app.min.js"></script>
-        <script src="main.js"></script>
+        <script src=""></script>
         <script src="schemaSpy.js"></script>
     </body>
 </html>
