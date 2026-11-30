@@ -6,14 +6,15 @@ import uk.gov.justice.digital.hmpps.gradle.PortForwardRedisTask
 import uk.gov.justice.digital.hmpps.gradle.RevealSecretsTask
 
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.0.15"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
   kotlin("plugin.jpa") version "2.4.21"
   kotlin("plugin.spring") version "2.4.21"
   idea
   id("org.springdoc.openapi-gradle-plugin") version "2.1.0"
 }
 
-extra["logback.version"] = "1.6.3"
+// The HMPPS plugin pins OpenTelemetry to 1.65.0. Keep it aligned with the Kotlin extension.
+extra["opentelemetry.version"] = "1.68.0"
 
 configurations {
   testImplementation { exclude(group = "org.junit.vintage") }
@@ -23,18 +24,21 @@ dependencies {
   implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
   implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.6.0")
   implementation("org.springframework.boot:spring-boot-starter-webflux")
-  implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+  implementation("org.springframework.boot:spring-boot-starter-data-jpa") {
+    // The entities use annotations, so the JAXB implementation is unnecessary for JPA.
+    exclude(group = "org.glassfish.jaxb", module = "jaxb-runtime")
+  }
   implementation("org.springframework.boot:spring-boot-starter-flyway")
   implementation("org.springframework.boot:spring-boot-starter-security")
   implementation("org.springframework.boot:spring-boot-starter-webclient")
   implementation("org.springframework.security:spring-security-access")
   implementation("org.springframework.boot:spring-boot-starter-validation")
   implementation("io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:2.34.0")
-  implementation("io.opentelemetry:opentelemetry-extension-kotlin:1.68.0")
+  implementation("io.opentelemetry:opentelemetry-extension-kotlin")
 
   runtimeOnly("org.flywaydb:flyway-database-postgresql")
   implementation("com.zaxxer:HikariCP:7.1.0")
-  runtimeOnly("org.postgresql:postgresql:42.7.14")
+  runtimeOnly("org.postgresql:postgresql:42.7.15")
   implementation("com.fasterxml.uuid:java-uuid-generator:5.2.0")
   implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
 
