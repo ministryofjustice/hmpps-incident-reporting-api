@@ -1146,7 +1146,7 @@ class ReportResourceTest : SqsIntegrationTestBase() {
           "A new incident created in the new service of type find of illicit items"
         }
         val expectedDuplicatedReportId = if (fieldName == "duplicatedReportId") {
-          "${duplicatedExistingReport.id}"
+          "\"${duplicatedExistingReport.id}\""
         } else {
           null
         }
